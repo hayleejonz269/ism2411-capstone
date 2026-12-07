@@ -14,7 +14,7 @@ This project analyzes retail store sales throughout 2025 using python. The goal 
 3. Which region generates the highest average revenue per sales record?
 
 ## Key Findings
-- Total revenue was $2,027,116.34.
+- Total revenue was $2,027,118.34.
 - A total of 16,528 units were sold.
 - Electronics generated the highest revenue at $830,518.13.
 - December had the highest monthly revenue at $216,243.15.
@@ -37,4 +37,4 @@ The original dataset contained 5,000 rows. After removing duplicates, invalid da
 - `retail_sales_report.pdf` - Final project report
 
 ## AI Disclosure
-Used AI to help understanding project, and re-explain some code
+Used AI to help understanding project, and re-explain some code and debugging. 
